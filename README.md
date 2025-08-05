@@ -18,10 +18,6 @@ A simple and interactive To-Do List web app built using **HTML**, **CSS**, and *
 - **JavaScript (Vanilla)**
 - **LocalStorage API**
 
-## 🖼️ Preview
-
-![App Screenshot](screenshot.png) <!-- Optional: add a screenshot image if available -->
-
 ## 📂 Project Structure
 
 ```
@@ -72,6 +68,3 @@ cd todo-app
 
 ---
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
