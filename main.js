@@ -37,7 +37,6 @@ let todos = [];
 				todos.push(todo);
 				localStorage.setItem('todos', JSON.stringify(todos));
 				e.target.reset();
-
 				DisplayTodos();
 			});
 
